@@ -1,0 +1,7 @@
+{
+  "name": "Super TTS Pro",
+  "description": "Hệ thống TTS chuyên nghiệp: Không giới hạn ký tự, xử lý hàng loạt, tự động tạo phụ đề, tốc độ cực nhanh và hoàn toàn miễn phí.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
