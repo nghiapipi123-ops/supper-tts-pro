@@ -22,6 +22,7 @@ export interface SavedClonedVoice {
     description: string;
     ttsInstruction: string;
     sourceFileName?: string;
+    baseVoice?: VoiceName;
   };
   createdAt: number;
 }
@@ -34,8 +35,10 @@ export interface TTSConfig {
   pitch: number;
   style: string;
   clonedVoiceProfile?: {
+    name?: string;
     description: string;
     ttsInstruction: string;
     sourceFileName?: string;
+    baseVoice?: VoiceName;
   };
 }
